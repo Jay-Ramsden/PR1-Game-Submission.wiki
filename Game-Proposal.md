@@ -11,17 +11,17 @@
 ***
 
 ## Description
-In this game the crab is moved around by the player in order to eat as all the worms whilst at the same time avoiding being eaten by the lobster.
+You're a celestial star voyager battling their way through swarms of killer robot droids in order to grab a research artifact from their leader for the scientists back on Earth. Collect new equipment and persevere in order to recover the research material.
 
 ***
 
 ## User Requirements
-1. The user can move the crab around in four directions.
-2. There are many worms waiting to be eaten.
-3. If the crab collides with a worm the worm is eaten and the players score increases.
-4. As the crab moves around their energy level decreases. If it reaches less than 5% the crab dies.
-5. The lobster will chase the crab and if it collides with the crab, the crab dies
-6. If the crab eats all the worms they win the game.
+1. The user can move the ship on the X and Y axis.
+2. The killeroids must be killed to progress.
+3. Collecting specific power ups allows the user to heal or gain a new ability.
+4. If the ship is hit, they take damage. Game over appears when their health reaches 0%.
+5. The pilot will collect synergy in order to do a powerful AoE attack.
+6. The user must enter a final battle, to win they collect the artifact from the final boss.
 
 ***
 
