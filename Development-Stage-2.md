@@ -1,7 +1,7 @@
 
 ***
 
-# Stage 1 - The Concept
+# Stage 2 - The Concept
 
 ***
 
