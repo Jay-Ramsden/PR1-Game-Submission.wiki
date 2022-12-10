@@ -1,4 +1,11 @@
-# Game Requirements -  Killeroids
+
+***
+
+# Development Stage 1 - Game Concept
+
+***
+
+## Game Requirements -  Killeroids
 
 ***
 
@@ -10,12 +17,12 @@
 
 ***
 
-## Description
+### Description
 You're a celestial star voyager battling their way through swarms of killer robot droids in order to grab a research artifact from their leader for the scientists back on Earth. Collect new equipment and persevere in order to recover the research material.
 
 ***
 
-## User Requirements
+### User Requirements
 1. The user can move the ship on the X and Y axis.
 2. The killeroids must be killed to progress.
 3. Collecting specific power ups allows the user to heal or gain a new ability.
@@ -25,17 +32,17 @@ You're a celestial star voyager battling their way through swarms of killer robo
 
 ***
 
-## Proposed Development
+### Proposed Development
 **IDE:** Visual Studio Code (Alex & Piers), PyCharm (Jay)
 **Programming Language:** Python
 **Game Engine:** PyGame
 
 ***
 
-## Game Start
+### Game Start
 
 ***
 
-## Game End
+### Game End
 
 ***
