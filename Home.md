@@ -19,7 +19,7 @@ Assignment Brief: [CO452 PR1 Assignment Brief 2022-23.pdf](https://github.com/Ja
 
 Coding Language used: Python/PyGame
 
-Project Idea: 
+Project Idea: Killeroids - a mixture between Asteroids and CoD: Zombies
 
 ***
 ### Basic Requirements
@@ -31,5 +31,13 @@ can increase or decrease.
 * There should be some form of ‘opposition’ (e.g. enemies, time limit, reduction in energy as player moves
 around the level etc.) that makes the objective of the game more challenging to achieve.
 
+***
+### Table Of Contents
+> Game Proposal
+> The Idea
+> Initial Coding
+> Concept Sketches
+> Test Run
+> Bug Fixes and Flaws
 ***
 
