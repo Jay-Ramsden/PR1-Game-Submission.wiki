@@ -34,19 +34,19 @@ around the level etc.) that makes the objective of the game more challenging to 
 ***
 ### Table Of Contents
 
-> Game Proposal
+> [Game Proposal](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-1)
 
-> The Idea
+> [The Idea](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-2)
 
-> Initial Coding
+> [Initial Coding](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-3)
 
-> Concept Sketches
+> [Concept Sketches](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-4)
 
-> Test Run
+> [Test Run](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-5)
 
-> Bug Fixes and Flaws
+> [Bug Fixes and Flaws](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-6)
 
-> The Finished Piece
+> [The Finished Piece](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-7)
 
 ***
 
