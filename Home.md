@@ -33,11 +33,18 @@ around the level etc.) that makes the objective of the game more challenging to 
 
 ***
 ### Table Of Contents
+
 > Game Proposal
+
 > The Idea
+
 > Initial Coding
+
 > Concept Sketches
+
 > Test Run
+
 > Bug Fixes and Flaws
+
 ***
 
