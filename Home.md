@@ -46,5 +46,7 @@ around the level etc.) that makes the objective of the game more challenging to 
 
 > Bug Fixes and Flaws
 
+> The Finished Piece
+
 ***
 
