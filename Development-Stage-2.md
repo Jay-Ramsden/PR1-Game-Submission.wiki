@@ -1,7 +1,7 @@
 
 ***
 
-# Stage 2 - The Concept
+# Development Stage 2 - The Idea
 
 ***
 
