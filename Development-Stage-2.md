@@ -1,7 +1,7 @@
 
 ***
 
-# Development Stage 2 - The Idea
+# Development Stage 2 - The Idea and Sketches
 
 ***
 
