@@ -31,7 +31,7 @@ You're a celestial star voyager battling their way through swarms of killer robo
 ***
 
 ### Proposed Development
-**IDE:** Visual Studio Code (Alex & Piers), PyCharm (Jay)
+**IDE:** Visual Studio Code (Alex), PyCharm (Jay)
 
 **Programming Language:** Python
 
