@@ -10,7 +10,6 @@
 
 || _Alexander Walker_: 22206619 ||
 
-|| _Piers Watson_: 22211638 ||
 
 ***
 ### Project Details
@@ -36,17 +35,15 @@ around the level etc.) that makes the objective of the game more challenging to 
 
 > [Game Proposal](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-1)
 
-> [The Idea](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-2)
+> [The Idea and Sketches](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-2)
 
 > [Initial Coding](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-3)
 
-> [Concept Sketches](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-4)
+> [Test Run](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-4)
 
-> [Test Run](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-5)
+> [Bug Fixes and Flaws](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-5)
 
-> [Bug Fixes and Flaws](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-6)
-
-> [The Finished Piece](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-7)
+> [The Finished Piece](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-6)
 
 ***
 
