@@ -13,8 +13,6 @@
 
 || _Alexander Walker: 22206619_ ||
 
-|| _Piers Watson: 22211638_ ||
-
 ***
 
 ### Description
