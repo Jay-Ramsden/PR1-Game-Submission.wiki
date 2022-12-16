@@ -47,4 +47,4 @@ You play as Aster, a half elf archer from the Feywild. The user must control Ast
 
 ***
 <-- [Back to Home](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Home) ||
-(Development Stage 2)[https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-2] -->
+[Development Stage 2](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Stage-2) -->
