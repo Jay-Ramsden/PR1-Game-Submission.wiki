@@ -18,7 +18,7 @@ Assignment Brief: [CO452 PR1 Assignment Brief 2022-23.pdf](https://github.com/Ja
 
 Coding Language used: Python/PyGame
 
-Project Idea: Killeroids - a mixture between Asteroids and CoD: Zombies
+Project Idea: Demilich's Retreat
 
 ***
 ### Basic Requirements
