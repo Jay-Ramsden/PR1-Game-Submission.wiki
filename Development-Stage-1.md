@@ -16,7 +16,7 @@
 ***
 
 ### Description
-You play as Aster, the half elf archer from the Feywild 
+You play as Aster, a half elf archer from the Feywild. The user must control Aster to fight goblins, skeletons, gargoyles and bugbears. The final boss is Demilich, a skeleton skull with a lot to scream about. You must defeat it to gain your ancestral bow and mend the link between the overworld and the Feywild. This takes inspiration from Journey of the Prairie King, but with a more D&D style to it.
 
 ***
 
