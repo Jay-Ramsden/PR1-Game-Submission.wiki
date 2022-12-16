@@ -5,7 +5,7 @@
 
 ***
 
-## Game Requirements -  Killeroids
+## Game Requirements -  Demilich's Retreat
 
 ***
 
@@ -16,16 +16,16 @@
 ***
 
 ### Description
-You're a celestial star voyager battling their way through swarms of killer robot droids in order to grab a research artifact from their leader for the scientists back on Earth. Collect new equipment and persevere in order to recover the research material.
+You play as Aster, the half elf archer from the Feywild 
 
 ***
 
 ### User Requirements
-1. The user can move the ship on the X and Y axis.
-2. The killeroids must be killed to progress.
-3. Collecting specific power ups allows the user to heal or gain a new ability.
-4. If the ship is hit, they take damage. Game over appears when their health reaches 0%.
-5. The pilot will collect synergy in order to do a powerful AoE attack.
+1. The user can move the character on the X and Y axis.
+2. The creatures must be killed to progress.
+3. Collecting specific power ups allows the user to heal or gain a spell to cast.
+4. If the character is hit, they take damage. Game over appears when their health reaches 0%.
+5. Different drops per round with specific abilities.
 6. The user must enter a final battle, to win they collect the artifact from the final boss.
 
 ***
