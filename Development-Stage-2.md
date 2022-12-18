@@ -11,9 +11,43 @@ Our main inspiration is Journey of the Prairie King, an arcade game featured in 
 
 ***
 
-## About Aster
+## Characters
 
-**ἀστήρ** (pronounced: Aster) is the user's character. A half elf fighter who specialises in archery, he comes from the Feywild. The Feywild is a Plane in which magic exists freely
+### ἀστήρ
+
+(pronounced: Aster) is the user's character. A half elf fighter who specialises in archery, he comes from the Feywild. The Feywild is a Plane in which magic exists freely. He uses a bow, but collects spell tomes to use on his adventure.
+
+### Goblins
+
+The first wave of enemies in this challenge, with low health and average movement speed, there is nothing really special about these enemies. They tend to attack in groups, which means that they are almost like sitting ducks for Area of Effect attacks.
+
+### Skeletons
+
+Skeletons work alone, and in the second wave you'll see them coming onto screen fast than the goblins. They occasionally fire ranged attacks, so keep a keen eye from across the screen.
+
+### Gargoyles
+
+With higher health than the goblins and the skeletons, they walk slightly slower than this counterparts due to their stiff stone structure. These creatures can teleport every 15 seconds, which can move them to the other side of the room. This freezes the gargoyle for 5 seconds.
+
+### Bugbears
+
+Wave 4's enemies are tougher than the last 3. With a special attack that can drain lots of health from the player, they're tougher then the previous three enemies. However, the special attack will slow the bugbear for 10 seconds after the attack. The attack recharges after 20 seconds.
+
+### Demilich
+
+A floating skeleton head with a lot to say
+
+***
+
+## The Story
+
+***
+
+## Mechanics 
+
+***
+
+## Game Art
 
 ***
 
