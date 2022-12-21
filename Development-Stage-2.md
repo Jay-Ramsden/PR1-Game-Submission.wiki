@@ -15,7 +15,9 @@ Our main inspiration is Journey of the Prairie King, an arcade game featured in 
 
 ### ἀστήρ
 
-(pronounced: Aster) is the user's character. A half elf fighter who specialises in archery, he comes from the Feywild. The Feywild is a Plane in which magic exists freely. He uses a bow, but collects spell tomes to use on his adventure.
+(pronounced: Aster) is the user's character. A half elf fighter who specialises in archery, he comes from the Feywild. The Feywild is a Plane in which magic exists freely. He uses a bow, but collects spell tomes to use on his adventure. Aster is a Dungeons and Dragons character created by Jay to use in Bucks Tabletop society sessions. Below is his custom design sheet, with character sheet attached
+
+![Custom dimensions 200x350 px](https://user-images.githubusercontent.com/114756116/208963846-c9271c68-c69d-48f6-9a0f-80e5f5ec1735.jpeg)
 
 ### Goblins
 
