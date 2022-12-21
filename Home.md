@@ -20,6 +20,8 @@ Coding Language used: Python/PyGame
 
 Project Idea: Demilich's Retreat
 
+All credits and referencing can be found on the [Development Credits](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki/Development-Credits) page of the Wiki.
+
 ***
 ### Basic Requirements
 
