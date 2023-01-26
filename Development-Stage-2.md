@@ -16,7 +16,7 @@ Our main inspiration is Journey of the Prairie King, an arcade game featured in 
 
 ### Dungeons & Dragons
 
-Dungeons and Dragons is a tabletop roleplay game where you can play how you like. your game master or Dungeon Master will have a specific one shot or campaign designed for the party. ἀστήρ is Jay's one shot campaign 
+Dungeons and Dragons is a tabletop roleplay game where you can play how you like. your game master or Dungeon Master will have a specific one shot or campaign designed for the party. ἀστήρ is Jay's character from a "one shot" he played in. 
 
 ***
 
@@ -46,7 +46,7 @@ Wave 4's enemies are tougher than the last 3. With a special attack that can dra
 
 ### Demilich
 
-A floating skeleton head with a lot to say
+A floating skeleton head with a lot to say. Fires projectiles at Aster from afar, which you have to counter.
 
 ***
 
@@ -57,14 +57,20 @@ A floating skeleton head with a lot to say
 ## Mechanics
 
 ### Movement
+Movement will be done in eight directions - cardinal and diagonal.
 
 ### Attacking
+Aster will be able to fire his bow in eight directions, the same directions he can move in.
 
 ### Powerup Abilities
+The player will be able to use powerups in the form of magic, such as Fire Bolt, Shocking Grasp, Cure Wounds, etc.
+These should have differing effects - Cure Wounds should heal Aster, Fire Bolt should launch out high damage projectiles, and so on.
 
 ### Enemies Abilities
+The enemies should have the abilities mentioned in the Characters section.
 
 ### Wave System
+Each type of enemy should only spawn on a single wave, and a limited amount of them will spawn. When all of them are killed, the player should be able to move on to the next level, which has a new wave of different enemies.
 
 ### Demilich
 
