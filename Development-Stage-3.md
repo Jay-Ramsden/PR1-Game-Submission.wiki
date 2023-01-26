@@ -15,7 +15,7 @@ This allowed for the testing of the basics - how the player moved, how the playe
 With this basic gameplay loop solidified, I was free to move on to the test run.
 
 ## Testing
-Below is an image of the first prototype of the game.
+Below is an image of the first prototype of the game. Aster is shown in the red square, the enemies are blue squares, and Aster's arrow is shown in yellow.
 ![](https://github.com/Jay-Ramsden/PR1-Game-Submission/blob/main/elder%20commit.png)
 
 ***
