@@ -12,14 +12,11 @@ The initial prototype was made in a couple hours, and its features were as follo
 * An endless amount of randomly spawning enemies, which can be hit and removed by an arrow. Doing this also removes the arrow, allowing the player to fire again.
 
 This allowed for the testing of the basics - how the player moved, how the player fired the bow, how fast the enemies moved - and how they all felt.
-Eventually, after getting the mechanics and feel down, we added:
+With this basic gameplay loop solidified, I was free to move on to the test run.
 
-***
-
-## Additional features
-* Waves, hit points for Aster, and the ability to lose
-* Power-ups, in the form of the magic system
-* Different enemy types, each with their own movement and mechanics (including the final boss)
+## Testing
+Below is an image of the first prototype of the game.
+![](https://github.com/Jay-Ramsden/PR1-Game-Submission/blob/main/elder%20commit.png)
 
 ***
 
