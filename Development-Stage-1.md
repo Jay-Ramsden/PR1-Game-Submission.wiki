@@ -31,7 +31,7 @@ You play as Aster, a half elf archer from the Feywild. The user must control Ast
 ***
 
 ### Proposed Development
-**IDE:** Visual Studio Code (Alex), PyCharm (Jay)
+**IDE:** PyCharm
 
 **Programming Language:** Python
 
