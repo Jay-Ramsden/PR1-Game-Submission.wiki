@@ -7,7 +7,7 @@ Eventually, after getting the mechanics and feel down, features were added as th
 ## Additional features
 * Waves, hit points for Aster, and the ability to lose
 * Jay supplied visuals for the power-ups
-* I added then visually and coded them to be picked up
+* I added them visually and coded them to be picked up
 * Jay created the backgrounds (both in-level and between levels)
 * I coded them into the game, as well as the transition cutscene between them
 * Powerups became functional, and the spawning system was changed as per Jay's feedback
