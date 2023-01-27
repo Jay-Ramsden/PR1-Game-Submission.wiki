@@ -40,12 +40,14 @@ You play as Aster, a half elf archer from the Feywild. The user must control Ast
 ***
 
 ### Game Start
-![](https://github.com/Jay-Ramsden/PR1-Game-Submission/blob/main/splash.png)
+
+![demilich's retreat start](https://user-images.githubusercontent.com/114756116/215070844-65417e1d-7140-4b14-851f-5bba4cbdd92b.jpg)
 
 ***
 
 ### Game End
-![](https://github.com/Jay-Ramsden/PR1-Game-Submission/blob/main/ending.png)
+
+![demilich's retreat END](https://user-images.githubusercontent.com/114756116/215070800-c18f194c-54b6-4f37-893b-dfccdbf53f45.jpg)
 
 ***
 <-- [Back to Home](https://github.com/Jay-Ramsden/PR1-Game-Submission/wiki) ||
