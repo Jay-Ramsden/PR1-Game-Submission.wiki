@@ -80,9 +80,16 @@ Each type of enemy should only spawn on a single wave, and a limited amount of t
 
 ### Main Menu
 
+![demilich's retreat start](https://user-images.githubusercontent.com/114756116/215080588-e62ac158-737a-438e-a331-411eb344e679.jpg)
+![demilich's retreat END](https://user-images.githubusercontent.com/114756116/215080670-95c68b7d-6e4d-4b55-9507-3a0469402fbf.jpg)
+
 ### Character and Enemy Art
 
+In the end product all characters were displayed using boxes
+
 ### Backgrounds
+
+![all backgrounds](https://user-images.githubusercontent.com/114756116/215080499-0b6b2d36-f120-4fc1-92a8-5674027227ad.jpg)
 
 ### Powerup Tiles
 
