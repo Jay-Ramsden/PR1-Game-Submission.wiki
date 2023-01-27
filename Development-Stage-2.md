@@ -86,7 +86,11 @@ Each type of enemy should only spawn on a single wave, and a limited amount of t
 
 ### Powerup Tiles
 
+![all powerups](https://user-images.githubusercontent.com/114756116/215077889-0a2758b0-9a9c-4512-b01a-471046d369bf.jpg)
+
 ### Aster's Powerup Usage Scenes
+
+These were never programmed in as all powerups were made into one effect.
 
 ***
 
